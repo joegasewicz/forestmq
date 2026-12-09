@@ -93,3 +93,7 @@ TODO
 
 ### Acknowledgement
 - [libevent](https://libevent.org/)
+
+### AI agents
+
+AI agents may inspect ForestMQ and suggest changes in chat. Only human developers may edit the project. See [AGENTS.md](AGENTS.md) for the full policy and repository guide.
