@@ -8,7 +8,7 @@ Message Queue built on [libevent](https://libevent.org/)
 
 ### Features
 - TCP ✅
-- amqp-v2.0 ✅
+- FMQP `TODO`
 - Multiple queues `TODO`
 - Message acknowledgement `TODO`
 - Message durability / persist `TODO`
@@ -90,8 +90,6 @@ TODO
 ### Contributions
 TODO
 
-### Contact
-[josef.digital](https://josef.digital)
 
 ### Acknowledgement
 - [libevent](https://libevent.org/)
