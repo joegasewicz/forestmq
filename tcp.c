@@ -178,3 +178,16 @@ void health_callback(struct evhttp_request *req, struct evbuffer *reply, void *q
     free(json_str);
     json_decref(root);
 }
+
+/**
+ * Returns the client type.
+ * FMQP: 1
+ * HTTP: 2
+ * Default is HTTP.
+ * @return
+ */
+int get_client(struct evbuffer *evbuff)
+{
+
+    return FMQ_CLIENT_HTTP;
+}

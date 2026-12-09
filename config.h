@@ -53,6 +53,8 @@
 #define FMQ_ALLOWED_HOSTS_LENGTH 10
 #define FMQ_ALLOWED_HOSTS_BYTES 1080
 #define FMQ_DEFAULT_ALLOWED_HOSTS "localhost,0.0.0.0,127.0.0.1,host.docker.internal"
+#define FMQ_CLIENT_FMQP 1
+#define FMQ_CLIENT_HTTP 2
 #define FMQ_VERSION "v0.6.5\n\n"
 /* ANSI STRING */
 #define FMQ_PREAMBLE_MSG "\n" \
