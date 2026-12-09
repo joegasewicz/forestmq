@@ -4,10 +4,6 @@ project(forest_mq C)
 set(CMAKE_C_STANDARD 11)
 
 add_executable(forest_mq main.c
-        consumer.c
-        consumer.h
-        provider.c
-        provider.h
         queue.c
         queue.h
         config.c
@@ -16,10 +12,10 @@ add_executable(forest_mq main.c
         server.h
         utils.c
         utils.h
-        amqp.c
-        amqp.h
         tcp.c
         tcp.h
+        fmpq.c
+        fmpq.h
 )
 
 find_package(PkgConfig REQUIRED)

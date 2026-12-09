@@ -37,6 +37,8 @@ static void resp_callback(struct evhttp_request *req, void *server)
     const FMQ_Server *s = (FMQ_Server*)server;
     const FMQ_Queue *q = (FMQ_Queue*)s->queue;
     struct evbuffer *reply = evbuffer_new();     // <-- Allocate storage for a new evbuffer.
+    // Check if the client is using FMQP or HTTP
+
 
     const char *request_uri = evhttp_request_get_uri(req);
     const char *request_host = evhttp_request_get_host(req);
@@ -105,10 +107,10 @@ static int start_server(FMQ_Server *s)
 {
     char http_addr[] = "0.0.0.0";
     ev_uint16_t http_port = (ev_uint16_t)s->port;
-
+    // Check if the client is using FMQP or HTTP
     struct event_base *base = event_base_new();
 
-    // TODO Start AMPQ listener on port 5672 using the same event base
+    // TODO Start FMPQ listener on port 5672 using the same event base
     // start_amqp_listener(base, s->queue); TODO
 
     struct evhttp *http_server = evhttp_new(base);
